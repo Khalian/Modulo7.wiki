@@ -11,8 +11,10 @@ Modulo7 uses the most modern tools available for build and release.
 1. Gradle build tool (v 2.4 or later) : You can find the gradle build tool installer and information here:
 [Gradle](https://gradle.org/gradle-download/) 
 
-2. Opencv : The project needs the opencv library natively installed, as it is not available in maven repo:
+2. OpenCV : The project needs the opencv library natively installed, as it is not available in maven repo:
 [Opencv](http://opencv.org/downloads.html)
+
+3. Java 1.8 - While there is no particular reason as to why Java 1.7 wont work, I have kept the versions as current as possible. Set JAVA_HOME = JDK Location of java 1.8 so that gradle can pick up the correct SDK.
 
 ### Instructions for build:
 
