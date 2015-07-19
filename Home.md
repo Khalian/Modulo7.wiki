@@ -1,6 +1,10 @@
 # Welcome to the Modulo7 wiki!
 
-Please have a look at the Modulo7 Readme.md to get a better understanding of what this project is all about. 
+## What is Modulo7
+
+Modulo7 is an research attempt to build a purely objective music analyzer, statistics miner, ranking and recommendation engine and genre identifier using music theory and natural language principles. Most music recommendation engines take into account user feedback for recommendation and analysis purpose. At the heart of every user's choice on which song sounds good is a solid objective music theoretic basis on which the user "likes" a particular song. Modulo7 leverages these concepts to make a bleeding edge music analyzer. 
+
+Modulo7 is still in active development and not ready for consumption. 
 
 ## Build instructions
 
@@ -22,3 +26,5 @@ Modulo7 uses the most modern tools available for build and release.
 
 1. Set environment variable OPENCV_HOME to installed location of opencv
 2. run gradle build on command prompt. It will create all the required native libs and jars required. 
+
+# WIKI is under construction. You can expect the architecture to be posted next. 
