@@ -26,5 +26,6 @@ Modulo7 uses the most modern tools available for build and release.
 
 1. Set environment variable OPENCV_HOME to installed location of opencv
 2. run gradle build on command prompt. It will create all the required native libs and jars required. 
+3. run gradle idea on command prompt. It will create the required intelliJ project which you can then import. Alternatively you can type grade eclipse for eclipse project. 
 
 # WIKI is under construction. You can expect the architecture to be posted next. 
