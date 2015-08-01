@@ -21,10 +21,4 @@ Modulo7 uses the most modern tools available for build and release.
 
 4. Python 2.7 : I have not developed for python 3.x as most opencv documentation using python bindings exists in python. My ultimate aim is to port all the code to opencv C++ and deprecate the project's python bindings to opencv (Python is only used for opencv operations)
 
-### Instructions for build:
-
-1. Set environment variable OPENCV_HOME to installed location of opencv
-2. run gradle build on command prompt. It will create all the required native libs and jars required. 
-3. run gradle idea on command prompt. It will create the required intelliJ project which you can then import. Alternatively you can type grade eclipse for eclipse project. 
-
 # WIKI is under construction. You can expect the architecture to be posted next. 
