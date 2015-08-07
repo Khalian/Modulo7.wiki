@@ -6,7 +6,7 @@ Some of these instructions will help you deploy opencv very quickly:-
 
 I used these scripts to install opencv 2.4x versions directly
 
-https://github.com/jayrambhia/Install-OpenCV
+https://github.com/Khalian/Install-OpenCV (forked from - https://github.com/jayrambhia/Install-OpenCV)
 
 Follow the instructions in this repository to install a version of opencv(preferably v2.4x). Alternatively you might choose to build opencv via alternate means. As long as the include and lib files are properly deployed, it should be fine.
 
