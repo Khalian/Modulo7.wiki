@@ -1,4 +1,4 @@
-# File formats to be supported (Progress is on going in all fronts)
+## # File formats to be supported (Progress is on going in all fronts)
 
 1. Music XML
 2. Midi
