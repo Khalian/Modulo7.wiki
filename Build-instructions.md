@@ -1,5 +1,3 @@
-## Build instructions
-
 Modulo7 uses the most modern tools available for build and release. 
 
 ### Prerequisites:
