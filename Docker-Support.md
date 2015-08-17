@@ -6,4 +6,4 @@ Docker is a container format and specification along with a deployment mechanism
 
 The current DockerFile will install all the dependencies and and build the Modulo7 jar.
 
-TODO : Host a standard image on a docker hub account
+TODO : Host a Modulo7 image on a docker hub account
