@@ -1,8 +1,11 @@
 ### File formats to be supported
 
-1. Music XML
-2. Midi
-3. MP3
-4. PNG Sheet Music
+Symbolic File Formats
+    Music XML
+    Midi
+    PNG Sheet Music
+   
+Acoustic File formats
+    MP3
 
 ###  Progress is on going in all fronts
