@@ -1,4 +1,4 @@
-### File formats to be supported
+The following file formats are officially supported for Modulo7 exposed to consumers. 
 
 Symbolic File Formats
 
@@ -16,4 +16,6 @@ Acoustic File formats
     4. MP3 - MP3, is an audio coding format for digital audio which uses a form of lossy data compression.
        [MP3 wikipedia page](https://en.wikipedia.org/wiki/MP3)
 
-###  Progress is on going in all fronts
+On top of this certain file formats are being supported purely for research purposes:-
+
+    1. Million Song Dataset HDF5 file : Contains features extracted from MP3 files (analogous to feature extraction in MP3 via the Echo Nest API but precomputed. This special file format is used for bench marking and avoiding copyright issues for MP3 files. 
