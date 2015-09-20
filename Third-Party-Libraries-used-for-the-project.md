@@ -15,3 +15,13 @@ Apache Lucene is a high-performance, full-featured text search engine library wr
 ### Apache Avro 
 
 Apache Avro is a data serialization system. Avro is used for disk persistence of Modulo7 objects and a primer for distribution in HDFS. 
+
+### JSoup
+
+JSoup is an XML parser and in case of Modulo7 is used to parse basic music xml files. 
+
+### Antlr
+
+Antlr (Another Tool for Language Recognition) is a powerful parser generator. Antlr is used in Modulo7 to parse custom SQL like queries input by users. 
+
+On Top of this Third Party libraries like Apache Commons IO etc are used for rudimentary processing.
