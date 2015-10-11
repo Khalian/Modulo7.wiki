@@ -25,3 +25,7 @@ JSoup is an XML parser and in case of Modulo7 is used to parse basic music xml f
 Antlr (Another Tool for Language Recognition) is a powerful parser generator. Antlr is used in Modulo7 to parse custom SQL like queries input by users. 
 
 On Top of this Third Party libraries like Apache Commons IO etc are used for rudimentary processing.
+
+### Alchemy
+
+Alchemy is an NLP as a service API. It provides support for semantic intent and language identification for text. Modulo7 uses it for analyzing aspects of the lyrical content of songs. 
