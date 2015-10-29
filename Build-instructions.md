@@ -1,5 +1,12 @@
 Modulo7 uses the most modern tools available for build and release. 
 
+### Build process
+1. git clone https://github.com/Khalian/Modulo7/
+2. cd Modulo7
+3. gradle build
+
+This generates a runnable jar in Modulo7/build/libs called Modulo-1.0.jar. You can run it using java -jar Modulo-1.0.jar. This starts up the Modulo7 Database Engine and Indexer Modules followed by a menu driven program. After that the program is self explanatory.  
+
 ### Prerequisites:
 
 1. Gradle build tool (v 2.4 or later) : You can find the gradle build tool installer and information here:
