@@ -8,6 +8,4 @@ In the other end of the spectrum most academic MIR engines rely on low level fea
 
 The target audience are musicologists who wish to analyze songs of different sources quickly and efficiently while screening out songs based on what music theoretic criteria they satisfy. 
 
-Modulo7 is still in active development and not ready for consumption. 
-
-# WIKI is under construction.
+Modulo7 is still in active development and not ready for consumption.
